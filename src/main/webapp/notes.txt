@@ -1,0 +1,41 @@
+Q. how can write java code inside the HTML file 
+A. There are 5 scripting elements used to write the java code inside the HTML 
+
+    Scripting element 								Syntax
+==============================================================================
+1. Declartive statement 							<%! declartion %>
+2. Comment Statement 								<%-- comment-- %>
+3. Epression Statement								<%= expression %>
+4. Scriptlet  statement 							<% scriptlet %>
+5. Directive statement 								<%@ directive%>
+
+================================================================================
+Example-1 
+count how many times page has been visited.
+
+Example2
+Greet someone 								response
+Form1.jsp--------------------->example2.jsp------------------>Hello xyz
+			name="xyz"
+			
+Exapmle 3
+			request           response
+	form2--------->example3.jsp------->factorial of 'num'
+			num
+			
+			
+Example 4
+	print the factorial upto num (response) in tabular format 
+	
+				request           response
+	form3--------->example4.jsp------->factorial of upto 'num' in tabular format
+			num
+			
+Example 5
+    check the authentication of user (use: "james" as username and "123" as password)
+    
+    		request           response
+	form4--------->example5.jsp------->Valid/ Invalid User
+			username 
+			password
+    
